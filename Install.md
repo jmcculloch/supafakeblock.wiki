@@ -16,6 +16,11 @@ If this plugin gets enough usage it will be published on the [Chrome Web Store](
     * Navigate to the directory with unzipped package from earlier step and click the `Select` button.
 * Close and reopen any Facebook tabs or they will be running a previous build.
 
+![1_enable_developer_mode](https://github.com/user-attachments/assets/716bbdd2-436a-4507-b565-5205c970cd2e)
+![2_load_unpacked](https://github.com/user-attachments/assets/a6ac07ab-0994-4eb9-950e-83f50ace96a7)
+![3_select_folder](https://github.com/user-attachments/assets/47049fc4-6f01-4cda-ac16-5adc1a191339)
+![4_installed](https://github.com/user-attachments/assets/26451749-fba3-4ae5-b7dd-b301a2504fdf)
+
 ## Firefox
 If this plugin gets enough usage it will be published on the [Firefox Add Ons](https://addons.mozilla.org/) and installed as any other extension.
 
