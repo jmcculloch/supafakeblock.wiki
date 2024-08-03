@@ -3,14 +3,14 @@
 If this plugin gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and [Firefox Add Ons](https://addons.mozilla.org/) and installed as any other extension.
 
 ## Extension Packages
-Installable packages are currently being uploaded [here](https://www.facebook.com/groups/supafakeblock/files/files).
+Installable packages are currently being uploaded https://github.com/jmcculloch/supafakeblock/releases/latest. Do not download the "source code" packages unless you intend to build from source.
 
 ## Chrome
 At the moment this plugin must be installed manually, as an "unpacked extension".
 
 If this plugin gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and installed as any other extension.
 
-* Download the latest `.zip` version from https://www.facebook.com/groups/supafakeblock/files/files
+* Download the latest `.zip` version from https://github.com/jmcculloch/supafakeblock/releases/latest
 * Extract the zip file, e.g. `unzip supafakeblock-VERSION.zip -d /path/to/destination/folder`
 * Open `about:extensions`
     * Toggle the `Developer mode` switch in the upper right hand corner
@@ -36,7 +36,7 @@ Firefox only allows "unsigned" extensions to be installed on a temporary basis. 
     * Select `supafakeblock-VERSION.zip` and click `Open`
 
 ### Signed package
-* Download the latest `.xpi` version from https://www.facebook.com/groups/supafakeblock/files/files
+* Download the latest `.xpi` version from https://github.com/jmcculloch/supafakeblock/releases/latest
 ![ff1_install_add_on_from_file](https://github.com/user-attachments/assets/aae1cd47-b783-49c1-b7ae-834d472c08a8)
 ![ff2_select_xpi](https://github.com/user-attachments/assets/c461c675-aa14-49a1-af95-7d6603e07d27)
 ![ff3_add_extension](https://github.com/user-attachments/assets/9c64d38f-c762-4268-a466-635ab55c0c13)
