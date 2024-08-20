@@ -1,6 +1,6 @@
 # How to Install
 
-If this plugin gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and [Firefox Add Ons](https://addons.mozilla.org/) and installed as any other extension.
+If this extension gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and [Firefox Add Ons](https://addons.mozilla.org/) and installed as any other extension.
 
 ## Extension Packages
 Installable packages are currently being uploaded https://github.com/jmcculloch/supafakeblock/releases/latest. Do not download the "source code" packages unless you intend to build from source.
