@@ -8,4 +8,9 @@ Supafakeblock is a [browser extension](https://en.wikipedia.org/wiki/Browser_ext
 
 Matches will get highlighted by rendering a bright background behind the link. Imagine searching a document with a `find` command with the results highlighted.
 
+* RED - Scammer
+* ORANGE - Spammer
+* YELLOW - Fake Profile
+
+
 Any potential fraudulent profiles can either be inspected by you manually or banned immediately, depending on the confidence of the report and your confidence in Supafakeblock.
