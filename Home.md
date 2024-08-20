@@ -8,6 +8,8 @@ Supafakeblock is a [browser extension](https://en.wikipedia.org/wiki/Browser_ext
 
 ![comments](https://github.com/user-attachments/assets/76144291-b8aa-4169-8702-59af7557c8bc)
 
+![member_list](https://github.com/user-attachments/assets/9390c92e-afe2-4c4f-bde4-71c578b4e3f1)
+
 Matches will get highlighted by rendering a bright background behind the link. Imagine searching a document with a `find` command with the results highlighted. The intensity of the background indicates the average confidence score from reports.
 
 * RED - Scammer
