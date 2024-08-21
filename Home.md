@@ -5,6 +5,7 @@ Supafakeblock is a [browser extension](https://en.wikipedia.org/wiki/Browser_ext
 * It only inspects content rendered by Facebook while you’re browsing.
 * It does not make any [API](https://en.wikipedia.org/wiki/API) calls on your behalf.
 * It does not do any automated group management.
+* It does not analyze or automatically report profiles. There is a feature to help you review profile for common scammer attributes but it is up to you to make a final determination and take action.
 
 ![comments](https://github.com/user-attachments/assets/76144291-b8aa-4169-8702-59af7557c8bc)
 
