@@ -4,7 +4,7 @@
 You can install as you would any other browser extension.
 
 * [Chrome Web Store](https://chromewebstore.google.com/detail/supafakeblock/cmefepmmmhoohmkpmabkhebbjfhjlced?authuser=0&hl=en) Available Now!
-* [Firefox Add Ons](https://addons.mozilla.org/) Coming soon.
+* [Firefox Add Ons](https://addons.mozilla.org/) Coming soon
 
 ## Extension Packages
 _This is only necessary if you want to build the extension from source or run a pre-release version before it is available on the Web Stores._
