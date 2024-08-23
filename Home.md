@@ -2,6 +2,9 @@
 
 Supafakeblock is a [browser extension](https://en.wikipedia.org/wiki/Browser_extension) that monitors content rendered by Facebook in your browser. Any profile links it detects are evaluated against a [crowdsourced](https://en.wikipedia.org/wiki/Crowdsourcing) blacklist of fraudulent profiles.
 
+* [Chrome Web Store](https://chromewebstore.google.com/detail/supafakeblock/cmefepmmmhoohmkpmabkhebbjfhjlced?authuser=0&hl=en) Available Now!
+* [Firefox Add Ons](https://addons.mozilla.org/) Coming soon
+
 * It only inspects content rendered by Facebook while you’re browsing.
 * It does not make any [API](https://en.wikipedia.org/wiki/API) calls on your behalf.
 * It does not do any automated group management.
