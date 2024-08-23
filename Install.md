@@ -1,9 +1,13 @@
 # How to Install
 
-If this extension gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and [Firefox Add Ons](https://addons.mozilla.org/) and installed as any other extension.
+## Web Stores
+You can install as you would any other browser extension.
+
+* [Chrome Web Store](https://chromewebstore.google.com/detail/supafakeblock/cmefepmmmhoohmkpmabkhebbjfhjlced?authuser=0&hl=en) Available Now!
+* [Firefox Add Ons](https://addons.mozilla.org/) Coming soon.
 
 ## Extension Packages
-Installable packages are currently being uploaded https://github.com/jmcculloch/supafakeblock/releases/latest. Do not download the "source code" packages unless you intend to build from source.
+_This is only necessary if you want to build the extension from source or run a pre-release version before it is available on the Web Stores._
 
 ## Chrome
 At the moment this plugin must be installed manually, as an "unpacked extension".
