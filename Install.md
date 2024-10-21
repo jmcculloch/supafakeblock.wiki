@@ -12,8 +12,6 @@ _This is only necessary if you want to build the extension from source or run a 
 ## Chrome
 At the moment this plugin must be installed manually, as an "unpacked extension".
 
-If this plugin gets enough usage it will be published on the [Chrome Web Store](https://chromewebstore.google.com/) and installed as any other extension.
-
 * Download the latest `.zip` version from https://github.com/jmcculloch/supafakeblock/releases/latest
 * Extract the zip file, e.g. `unzip supafakeblock-VERSION.zip -d /path/to/destination/folder`
 * Open `about:extensions`
